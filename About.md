@@ -1,7 +1,5 @@
-# Katana Map
-
 Map with locations, where you can see a katana sword.
 
 The idea is simple: if you're travelling somewhere, you can check if there is a (museum) exposition of katana sword close-by so you can visit it and enjoy.
 
-Everybody can add new locations.
+Everybody can add new locations, [see how](https://github.com/aleksandr-vin/katana-map/wiki/Adding-location).
