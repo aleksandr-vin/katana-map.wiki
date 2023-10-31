@@ -17,4 +17,6 @@ Maintainers will check the information and add it to the database.
 
 ## 2. Make the change yourself
 
-You can change the file [src/assets/katana-locations.json](../../edit/main/src/assets/katana-locations.json) yourself and create a pull request. Maintainers will check it and merge.
+You can change the file [src/assets/katana-locations.json](../edit/main/src/assets/katana-locations.json) yourself and create a pull request.
+
+Maintainers will check it and merge.
