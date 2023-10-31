@@ -4,4 +4,4 @@ Katana Map [https://aleksandr.vin/katana-map/](https://aleksandr.vin/katana-map/
 
 Everybody can **add new locations**: [see how](https://github.com/aleksandr-vin/katana-map/wiki/Adding-location).
 
-<img width="856" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/6ac19610-cac2-4681-aa9d-0409a6cf8da6">
+<img width="934" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/3e0414fb-1b9b-494b-8ff0-285c2892907e">
