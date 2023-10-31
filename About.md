@@ -6,4 +6,6 @@ Everybody can **add new locations**: [see how](https://github.com/aleksandr-vin/
 
 <img width="934" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/3e0414fb-1b9b-494b-8ff0-285c2892907e">
 
-<img width="892" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/23dc7918-2e79-41b3-9062-0db12284f8f2">
+<img width="827" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/83231d74-a6df-4f9e-9e6f-e252afeee44a">
+
+<img width="827" alt="image" src="https://github.com/aleksandr-vin/katana-map/assets/223293/f3826ab2-2632-412e-92c7-1acd03271231">
