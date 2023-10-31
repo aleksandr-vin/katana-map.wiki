@@ -11,7 +11,7 @@ There are couple of ways a location can be added to the database.
 
 ## 1. Create an issue
 
-You can go [here](https://github.com/aleksandr-vin/katana-map/issues) and create a new issue with all the information for new location.
+You can go [here](https://github.com/aleksandr-vin/katana-map/issues/new?assignees=aleksandr-vin&labels=new+location+request&projects=&template=new-location-request.md&title=) and create a new issue with all the information for new location.
 
 Maintainers will check the information and add it to the database.
 
